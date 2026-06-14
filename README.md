@@ -59,7 +59,7 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-You can also access the deployed Streamlit application here: [Student Dropout Prediction App](https://student-dropout-prediction-alessandroryo.streamlit.app/).
+You can also access the deployed Streamlit application here: [Student Dropout Prediction App](https://student-dropout-prediction-ap.streamlit.app/).
 
 ## Conclusion
 
